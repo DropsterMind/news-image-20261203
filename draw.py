@@ -25,12 +25,12 @@ TILES = [
     ("INDIA", "Parliament votes to expand lower house to ~850", "§", (128, 72, 10), (255, 246, 224)),
     ("ETHIOPIA", "Abiy to become president under new system", "★", (20, 92, 52), (234, 255, 240)),
     ("SEOUL", "Ex-first lady Kim's 5-year term upheld", "⚖", (74, 30, 84), (248, 236, 255)),
-    ("THE HAGUE", "Ressa ends ICC testimony in Duterte trial", "✎", (88, 88, 30), (252, 252, 228)),
+    ("WASHINGTON", "US jobless claims fall to 57-year low", "↘", (88, 88, 30), (252, 252, 228)),
     ("BRUSSELS", "EU: Meta breached rules over scam ads", "◎", (14, 52, 110), (232, 242, 255)),
     ("CLIMATE", "November first month over 2°C above pre-industrial", "☀", (150, 44, 10), (255, 240, 226)),
     ("SPACE", "Europa Clipper swings past Earth toward Jupiter", "✦", (18, 24, 64), (234, 238, 255)),
     ("BEIJING POOL", "Zhang breaks oldest short-course world record", "≋", (10, 96, 120), (228, 250, 255)),
-    ("INDONESIA", "Danantara to cut state firms 1,000 to 70", "⬢", (96, 20, 44), (255, 234, 240)),
+    ("HEALTH", "FDA approves first drug for rare brain lymphoma", "✚", (96, 20, 44), (255, 234, 240)),
 ]
 
 
